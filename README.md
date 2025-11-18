@@ -105,7 +105,7 @@ export default App;
 ## 2. 웹뷰에 로딩중인 상태를 표현하자.
 
 - https://velog.io/@ttoottie/RN-데이터-로딩-UI를-자연스럽게-구성해보자
-
+.
 ```bash
 npm install @react-native-masked-view/masked-view react-native-linear-gradient --save
 ```
